@@ -1,0 +1,25 @@
+{
+    "projects": [
+        {
+            "title": "Project One",
+            "description": "A modern software project focused on practical automation and a polished, reliable developer experience.",
+            "technologies": ["Python"],
+            "github": "https://github.com/anisheyyuwuu-exe",
+            "featured": true
+        },
+        {
+            "title": "Project Two",
+            "description": "A fast, focused utility for creating and managing structured digital files with a clean interface.",
+            "technologies": ["Python"],
+            "github": "https://github.com/anisheyyuwuu-exe",
+            "featured": true
+        },
+        {
+            "title": "Project Three",
+            "description": "A responsive web application with real-time status feedback and a lightweight, accessible interface.",
+            "technologies": ["HTML", "CSS", "JavaScript"],
+            "github": "https://github.com/anisheyyuwuu-exe",
+            "featured": false
+        }
+    ]
+}
