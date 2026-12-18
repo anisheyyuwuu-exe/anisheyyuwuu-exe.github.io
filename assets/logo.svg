@@ -1,7 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="anisheyyuwuu-exe">
-  <rect width="512" height="512" rx="256" fill="#121212"/>
-  <circle cx="256" cy="256" r="205" fill="none" stroke="#64b5f6" stroke-width="18"/>
-  <path d="M256 76v360M76 256h360" stroke="#64b5f6" stroke-width="10" stroke-linecap="round" opacity=".35"/>
-  <circle cx="256" cy="256" r="42" fill="#64b5f6"/>
-  <text x="256" y="275" text-anchor="middle" fill="#121212" font-family="Poppins, Arial, sans-serif" font-size="74" font-weight="700">A</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="ANISH-CREXX">
+  <rect width="512" height="512" rx="256" fill="#050821"/>
+
+  <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="256" cy="256" r="186"/>
+  </g>
+
+  <g fill="#ffffff" stroke="#050821" stroke-width="8">
+    <circle cx="210" cy="166" r="12"/>
+    <circle cx="202" cy="214" r="12"/>
+    <circle cx="161" cy="214" r="12"/>
+    <circle cx="224" cy="214" r="12"/>
+    <circle cx="256" cy="214" r="12"/>
+    <circle cx="288" cy="214" r="12"/>
+    <circle cx="310" cy="166" r="12"/>
+    <circle cx="310" cy="214" r="12"/>
+    <circle cx="351" cy="214" r="12"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="square">
+    <path d="M180 162h66"/>
+    <path d="M210 118v48"/>
+    <path d="M256 118v96"/>
+    <path d="M274 118v96"/>
+    <path d="M310 118v48"/>
+    <path d="M266 118v96"/>
+
+    <path d="M134 192h68"/>
+    <path d="M202 192v22"/>
+    <path d="M161 214h41"/>
+    <path d="M224 214h32"/>
+    <path d="M288 214h22"/>
+    <path d="M310 192h68"/>
+    <path d="M310 192v22"/>
+  </g>
+
+  <g fill="#ffffff" stroke="#050821" stroke-width="8">
+    <circle cx="202" cy="318" r="12"/>
+    <circle cx="161" cy="318" r="12"/>
+    <circle cx="224" cy="318" r="12"/>
+    <circle cx="256" cy="318" r="12"/>
+    <circle cx="288" cy="318" r="12"/>
+    <circle cx="310" cy="318" r="12"/>
+    <circle cx="351" cy="318" r="12"/>
+  </g>
+
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="square">
+    <path d="M134 318h27"/>
+    <path d="M161 318h41"/>
+    <path d="M224 318h32"/>
+    <path d="M288 318h22"/>
+    <path d="M310 318h41"/>
+    <path d="M351 318h27"/>
+
+    <path d="M180 366h66"/>
+    <path d="M210 326v70"/>
+    <path d="M256 318v90"/>
+    <path d="M274 318v96"/>
+    <path d="M266 318v90"/>
+    <path d="M310 326v70"/>
+  </g>
+
+  <rect x="22" y="230" width="468" height="93" fill="#050821"/>
+  <text x="256" y="296"
+        text-anchor="middle"
+        fill="#ffffff"
+        font-family="Impact, 'Arial Black', sans-serif"
+        font-size="68"
+        font-weight="900"
+        letter-spacing="-2"
+        textLength="432"
+        lengthAdjust="spacingAndGlyphs">ANISH-CREXX</text>
 </svg>

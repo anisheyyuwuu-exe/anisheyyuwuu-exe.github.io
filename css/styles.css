@@ -74,17 +74,16 @@ nav {
     width: auto;
     object-fit: contain;
     transition: all 0.3s ease;
-    filter: brightness(0) saturate(100%);
 }
 
 /* Light theme - black logo */
 [data-theme="light"] .logo img {
-    filter: brightness(0) saturate(100%);
+    filter: none;
 }
 
 /* Dark theme - white logo */
 [data-theme="dark"] .logo img {
-    filter: brightness(0) saturate(100%) invert(1);
+    filter: none;
 }
 
 /* Hover effect */
@@ -1853,18 +1852,17 @@ nav {
     height: auto;
     margin-bottom: 20px;
     animation: pulse 2s infinite;
-    filter: brightness(0) saturate(100%);
-    transition: filter 0.3s ease;
+    transition: none;
 }
 
 /* Light theme - black logo */
 [data-theme="light"] .splash-logo {
-    filter: brightness(0) saturate(100%);
+    filter: none;
 }
 
 /* Dark theme - white logo */
 [data-theme="dark"] .splash-logo {
-    filter: brightness(0) saturate(100%) invert(1);
+    filter: none;
 }
 
 .loading-bar {
